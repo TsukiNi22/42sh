@@ -130,7 +130,7 @@ make set_font
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&vCenter=true&width=435&height=30&lines=✍️Authors)](https://git.io/typing-svg)
 ---
 
-- [@Tsukini22](https://github.com/Tsukini22)
+- [@TsukiNi22](https://github.com/TsukiNi22)
 - [@Alexy33](https://github.com/Alexy33)
 - [@YetAnotherMechanicusEnjoyer](https://github.com/YetAnotherMechanicusEnjoyer)
 - [@Heizmei](https://github.com/Heizmei)
